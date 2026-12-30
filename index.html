@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PANKAJ BHARDWAJ — Official Telegram Channel</title>
+  <meta name="description" content="Join Pankaj Bhardwaj's official Telegram channel. 70,301+ active members. 100% Free & Instant Access." />
+
+  <!-- Google Fonts: Montserrat & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Montserrat', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Reset & Full-viewport warm ivory/cream radial gradient background */
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      width: 100%;
+      overflow-x: hidden;
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at 50% 42%, #FFFDF5 0%, #FAF4E4 48%, #F2E8D0 100%);
+      color: #111111;
+    }
+
+    /* Full-screen Canvas for animated golden square network particles */
+    #network-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* Glossy 3D Metallic Gold Avatar Ring */
+    .gold-avatar-ring {
+      position: relative;
+      width: 132px;
+      height: 132px;
+      border-radius: 9999px;
+      padding: 7px;
+      background: linear-gradient(145deg, #FFF3B0 0%, #E5C158 28%, #B8860B 58%, #F3D982 82%, #9C710C 100%);
+      box-shadow:
+        0 14px 32px rgba(184, 134, 11, 0.28),
+        0 4px 10px rgba(0, 0, 0, 0.08),
+        inset 0 2px 4px rgba(255, 255, 255, 0.75),
+        inset 0 -3px 6px rgba(120, 82, 0, 0.45);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .gold-avatar-ring:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow:
+        0 18px 38px rgba(184, 134, 11, 0.36),
+        0 6px 14px rgba(0, 0, 0, 0.1),
+        inset 0 2px 4px rgba(255, 255, 255, 0.85),
+        inset 0 -3px 6px rgba(120, 82, 0, 0.45);
+    }
+
+    .gold-avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 9999px;
+      overflow: hidden;
+      background: #FFF9E6;
+      border: 3px solid #FFFDF5;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    /* LIVE NOW Pill Badge */
+    .live-badge {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      box-shadow: 0 4px 14px rgba(184, 134, 11, 0.12);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .pulse-dot {
+      position: relative;
+      width: 9px;
+      height: 9px;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #FFB347, #E67E22);
+      box-shadow: 0 0 8px rgba(230, 126, 34, 0.7);
+    }
+
+    .pulse-dot::after {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      background: rgba(245, 166, 35, 0.45);
+      animation: livePulse 1.8s ease-out infinite;
+    }
+
+    @keyframes livePulse {
+      0% { transform: scale(0.7); opacity: 0.9; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+
+    /* Rich Metallic Gold Text Gradient for "BHARDWAJ" */
+    .gold-text-gradient {
+      background: linear-gradient(180deg, #D9AE38 0%, #B8860B 55%, #996C08 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 1px 1px rgba(184, 134, 11, 0.18));
+    }
+
+    /* White Trust/Feature Pill Bar */
+    .feature-bar {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      box-shadow:
+        0 8px 24px rgba(168, 134, 48, 0.10),
+        0 2px 6px rgba(0, 0, 0, 0.03);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    /* 3D Glossy Metallic Gold CTA Button */
+    .btn-gold-cta {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #ECD06B 0%, #D4AE39 50%, #B88A1E 100%);
+      border: 1px solid #C89D28;
+      border-bottom: 4px solid #8F680E;
+      box-shadow:
+        0 12px 28px -6px rgba(184, 134, 11, 0.45),
+        0 4px 10px rgba(0, 0, 0, 0.08),
+        inset 0 1px 1px rgba(255, 255, 255, 0.72);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-gold-cta::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(
+        105deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.35) 50%,
+        transparent 100%
+      );
+      animation: shimmerSweep 3.8s infinite ease-in-out;
+    }
+
+    @keyframes shimmerSweep {
+      0% { left: -100%; }
+      40% { left: 140%; }
+      100% { left: 140%; }
+    }
+
+    .btn-gold-cta:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.04);
+      box-shadow:
+        0 16px 34px -6px rgba(184, 134, 11, 0.55),
+        0 6px 14px rgba(0, 0, 0, 0.10),
+        inset 0 1px 1px rgba(255, 255, 255, 0.8);
+    }
+
+    .btn-gold-cta:active {
+      transform: translateY(2px);
+      border-bottom-width: 2px;
+      box-shadow:
+        0 6px 16px -4px rgba(184, 134, 11, 0.4),
+        inset 0 1px 2px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Smooth subtle entrance animation */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .fade-up {
+      opacity: 0;
+      animation: fadeUp 0.7s ease-out forwards;
+    }
+    .delay-1 { animation-delay: 0.08s; }
+    .delay-2 { animation-delay: 0.16s; }
+    .delay-3 { animation-delay: 0.24s; }
+    .delay-4 { animation-delay: 0.32s; }
+    .delay-5 { animation-delay: 0.40s; }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen px-4 py-10 relative">
+
+  <!-- Animated Golden Square Network Background Canvas -->
+  <canvas id="network-canvas" aria-hidden="true"></canvas>
+
+  <!-- Centered Main Cardless Content Wrapper -->
+  <main class="relative z-10 w-full max-w-xl flex flex-col items-center text-center">
+
+    <!-- 1. Circular Profile Picture with Thick 3D Metallic Gold Ring -->
+    <div class="gold-avatar-ring mb-7 fade-up">
+      <div class="gold-avatar-inner">
+        <!--
+          TO USE YOUR OWN PHOTO:
+          Replace the `src` attribute below with the direct URL or local path of Pankaj Bhardwaj's photo.
+          Example: src="pankaj-photo.jpg" or src="https://yourdomain.com/photo.jpg"
+        -->
+        <img
+          src="https://placehold.co/300x300/2A261E/F5D77A?text=PB"
+          alt="Pankaj Bhardwaj"
+          class="w-full h-full object-cover object-center"
+          onerror="this.onerror=null;this.src='https://placehold.co/300x300/2A261E/F5D77A?text=PB';"
+        />
+      </div>
+    </div>
+
+    <!-- 2. "LIVE NOW" Pill Badge -->
+    <div class="live-badge inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full mb-5 fade-up delay-1">
+      <span class="pulse-dot" aria-hidden="true"></span>
+      <span class="text-xs sm:text-[13px] font-bold tracking-[0.12em] uppercase text-[#9A6B16]">
+        LIVE NOW
+      </span>
+    </div>
+
+    <!-- 3. Main Title: "PANKAJ BHARDWAJ" -->
+    <h1 class="font-display font-extrabold text-[28px] sm:text-4xl md:text-[42px] leading-tight tracking-tight uppercase mb-2 fade-up delay-2">
+      <span class="text-[#111111]">PANKAJ</span>
+      <span class="gold-text-gradient ml-1.5 sm:ml-2">BHARDWAJ</span>
+    </h1>
+
+    <!-- 4. Subtitle: "70,301+ active members" -->
+    <p class="text-sm sm:text-[17px] text-[#333333] font-medium mb-7 fade-up delay-2">
+      <strong class="font-bold text-[#B86E08]">70,301+</strong>
+      <span> active members</span>
+    </p>
+
+    <!-- 5. Trust / Feature Pill Bar -->
+    <div class="feature-bar w-full max-w-[390px] sm:max-w-[430px] rounded-2xl px-4 sm:px-7 py-3.5 sm:py-4 flex items-center justify-center gap-4 sm:gap-7 mb-7 fade-up delay-3">
+      <!-- Left Item: 100% Free -->
+      <div class="flex items-center gap-2 text-[#1A1A1A] font-semibold text-xs sm:text-[15px] whitespace-nowrap">
+        <svg class="w-4 h-4 sm:w-[18px] sm:h-[18px] text-[#C87D14] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1.05 14.55L7.4 12l1.41-1.41 2.14 2.13 4.24-4.24 1.41 1.41-5.65 5.66z"/>
+        </svg>
+        <span>100% Free</span>
+      </div>
+
+      <!-- Subtle Vertical Divider -->
+      <span class="h-5 w-px bg-[#D9CCB0] shrink-0" aria-hidden="true"></span>
+
+      <!-- Right Item: Instant Access -->
+      <div class="flex items-center gap-2 text-[#1A1A1A] font-semibold text-xs sm:text-[15px] whitespace-nowrap">
+        <svg class="w-4 h-4 sm:w-[18px] sm:h-[18px] text-[#C87D14] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/>
+        </svg>
+        <span>Instant Access</span>
+      </div>
+    </div>
+
+    <!-- 6. Primary 3D Glossy Gold CTA Button -->
+    <a
+      href="https://t.me/+2JraDhy0jPU5ODdl"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn-gold-cta w-full max-w-[390px] sm:max-w-[430px] rounded-2xl py-4 sm:py-[18px] px-6 flex items-center justify-center gap-3 text-white font-display font-extrabold text-base sm:text-lg tracking-wider uppercase no-underline fade-up delay-4"
+    >
+      <!-- Official White Telegram Paper-Plane Icon -->
+      <svg class="w-6 h-6 fill-current shrink-0 relative z-10 drop-shadow-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+      </svg>
+      <span class="relative z-10 drop-shadow-sm">JOIN CHANNEL</span>
+    </a>
+
+    <!-- 7. Footer Security Note -->
+    <div class="mt-6 inline-flex items-center gap-2 text-[11px] sm:text-xs font-semibold tracking-[0.14em] uppercase text-[#666666] fade-up delay-5">
+      <svg class="w-3.5 h-3.5 text-[#D98218] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm3 11c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
+      </svg>
+      <span>SECURE &amp; VERIFIED</span>
+    </div>
+
+  </main>
+
+  <!-- Interactive Animated Golden Square-Node Network Script -->
+  <script>
+    (function () {
+      const canvas = document.getElementById('network-canvas');
+      const ctx = canvas.getContext('2d');
+
+      let width = 0;
+      let height = 0;
+      let nodes = [];
+      let mouse = { x: null, y: null, radius: 150 };
+
+      // Resize canvas sharply for HiDPI screens
+      function resizeCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        canvas.style.width = width + 'px';
+        canvas.style.height = height + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        initNodes();
+      }
+
+      // Initialize floating golden square particles
+      function initNodes() {
+        const area = width * height;
+        const count = Math.max(28, Math.min(68, Math.floor(area / 22000)));
+        nodes = [];
+        for (let i = 0; i < count; i++) {
+          nodes.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.35,
+            vy: (Math.random() - 0.5) * 0.35,
+            size: Math.random() * 5 + 3.5, // Square node size
+            alpha: Math.random() * 0.45 + 0.35,
+          });
+        }
+      }
+
+      // Track mouse/pointer for subtle interactive connection lines
+      window.addEventListener('mousemove', (e) => {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+      });
+      window.addEventListener('mouseleave', () => {
+        mouse.x = null;
+        mouse.y = null;
+      });
+
+      // Animation loop
+      function animate() {
+        ctx.clearRect(0, 0, width, height);
+
+        const maxDist = width < 640 ? 125 : 175;
+
+        // Update positions & draw connecting golden lines
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          a.x += a.vx;
+          a.y += a.vy;
+
+          // Soft bounce at viewport edges
+          if (a.x < 0 || a.x > width) a.vx *= -1;
+          if (a.y < 0 || a.y > height) a.vy *= -1;
+
+          // Connect nearby nodes
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dx = a.x - b.x;
+            const dy = a.y - b.y;
+            const dist = Math.hypot(dx, dy);
+
+            if (dist < maxDist) {
+              const lineAlpha = (1 - dist / maxDist) * 0.28;
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.strokeStyle = `rgba(201, 162, 39, ${lineAlpha.toFixed(3)})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+
+          // Connect subtly to cursor
+          if (mouse.x !== null && mouse.y !== null) {
+            const dx = a.x - mouse.x;
+            const dy = a.y - mouse.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < mouse.radius) {
+              const lineAlpha = (1 - dist / mouse.radius) * 0.35;
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(mouse.x, mouse.y);
+              ctx.strokeStyle = `rgba(212, 175, 55, ${lineAlpha.toFixed(3)})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Draw golden square dots
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          ctx.fillStyle = `rgba(212, 175, 55, ${n.alpha.toFixed(3)})`;
+          ctx.fillRect(n.x - n.size / 2, n.y - n.size / 2, n.size, n.size);
+        }
+
+        requestAnimationFrame(animate);
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      window.onload = function () {
+        resizeCanvas();
+        animate();
+      };
+    })();
+  </script>
+</body>
+</html>
