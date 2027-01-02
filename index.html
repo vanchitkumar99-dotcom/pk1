@@ -34,11 +34,11 @@
       padding:28px 16px; overflow-x:hidden; position:relative;
       color:#f4faf8; font-family:'Inter',sans-serif;
       background:
-        radial-gradient(ellipse at 18% 15%, rgba(0,105,73,.22), transparent 42%),
-        radial-gradient(ellipse at 85% 80%, rgba(0,88,72,.18), transparent 40%),
-        linear-gradient(135deg,#03150f 0%,#061c15 48%,#03140f 100%);
+        radial-gradient(ellipse at 18% 15%, rgba(42,91,190,.24), transparent 42%),
+        radial-gradient(ellipse at 85% 80%, rgba(82,63,190,.20), transparent 40%),
+        linear-gradient(135deg,#071326 0%,#101d3b 50%,#080f25 100%);
     }
-    .orb { position:fixed; border:1px solid rgba(36,190,145,.08); background:rgba(24,116,88,.045); border-radius:48% 52% 42% 58%; pointer-events:none; }
+    .orb { position:fixed; border:1px solid rgba(100,145,255,.12); background:rgba(74,105,190,.07); border-radius:48% 52% 42% 58%; pointer-events:none; }
     .orb.one { width:210px;height:270px;right:-105px;top:12%;transform:rotate(24deg); }
     .orb.two { width:180px;height:260px;right:2%;bottom:-95px;transform:rotate(-18deg); }
     .orb.three { width:150px;height:230px;left:-115px;top:25%;transform:rotate(18deg); }
@@ -46,47 +46,47 @@
       width:min(100%,446px); position:relative; z-index:1; text-align:center;
       padding:43px 34px 39px; border-radius:30px;
       background:linear-gradient(145deg,rgba(10,27,22,.94),rgba(8,24,19,.92));
-      border:1px solid rgba(126,190,165,.13);
+      border:1px solid rgba(130,158,220,.18);
       box-shadow:0 28px 80px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.025);
     }
     .avatar-wrap {
       width:114px;height:114px;margin:0 auto 24px;padding:4px;border-radius:50%;
-      background:linear-gradient(145deg,#c2fff0,#18d6a2 48%,#087c60);
-      box-shadow:0 0 0 5px rgba(23,209,157,.06),0 0 32px rgba(20,211,159,.24);
+      background:linear-gradient(145deg,#dce7ff,#5594ff 48%,#6256dc);
+      box-shadow:0 0 0 5px rgba(83,132,255,.10),0 0 32px rgba(79,126,255,.28);
     }
-    .avatar { width:100%;height:100%;border-radius:50%;overflow:hidden;border:3px solid #0b211a;background:#152d24; }
+    .avatar { width:100%;height:100%;border-radius:50%;overflow:hidden;border:3px solid #101d38;background:#152d24; }
     .avatar img { width:100%;height:100%;display:block;object-fit:cover;object-position:center; }
-    .eyebrow { color:#b8c8c4;font-size:13px;font-weight:800;letter-spacing:.17em;margin:0 0 7px; }
+    .eyebrow { color:#c1cbe0;font-size:13px;font-weight:800;letter-spacing:.17em;margin:0 0 7px; }
     h1 { margin:0;color:#f7fbfa;font-size:clamp(27px,6vw,35px);line-height:1.15;font-weight:900;letter-spacing:-.045em; }
-    .intro { margin:12px auto 30px;max-width:340px;color:#aab8b4;font-size:14px;line-height:1.75;font-weight:500; }
+    .intro { margin:12px auto 30px;max-width:340px;color:#aebbd5;font-size:14px;line-height:1.75;font-weight:500; }
     .features { display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px; }
     .feature {
-      min-height:76px;border:1px solid rgba(130,171,157,.10);border-radius:18px;
+      min-height:76px;border:1px solid rgba(137,158,210,.13);border-radius:18px;
       background:rgba(255,255,255,.035);display:flex;flex-direction:column;
-      align-items:center;justify-content:center;gap:8px;color:#eaf4f1;font-size:13px;font-weight:700;
+      align-items:center;justify-content:center;gap:8px;color:#edf2ff;font-size:13px;font-weight:700;
     }
-    .feature svg { width:17px;height:17px;color:#20d5a0; }
+    .feature svg { width:17px;height:17px;color:#70a5ff; }
     .join-window {
       height:62px;border-radius:17px;background:rgba(255,255,255,.045);
-      border:1px solid rgba(130,171,157,.10);display:flex;align-items:center;
+      border:1px solid rgba(137,158,210,.13);display:flex;align-items:center;
       justify-content:center;gap:13px;margin-bottom:20px;
     }
-    .join-window span { color:#9eafaa;font-size:12px;font-weight:800;letter-spacing:.13em; }
-    #countdown { color:#24d5a2;font-size:26px;font-weight:900;letter-spacing:-.04em;font-variant-numeric:tabular-nums; }
+    .join-window span { color:#aab7d5;font-size:12px;font-weight:800;letter-spacing:.13em; }
+    #countdown { color:#7ca8ff;font-size:26px;font-weight:900;letter-spacing:-.04em;font-variant-numeric:tabular-nums; }
     .join-btn {
       min-height:68px;width:100%;display:flex;align-items:center;justify-content:center;gap:13px;
       border-radius:17px;text-decoration:none;color:white;font-size:17px;font-weight:900;
-      background:linear-gradient(105deg,#079b70 0%,#12bd91 55%,#24d4b4 100%);
-      box-shadow:0 12px 30px rgba(0,190,139,.22),inset 0 1px 0 rgba(255,255,255,.2);
+      background:linear-gradient(105deg,#315fce 0%,#477ce8 55%,#7667ed 100%);
+      box-shadow:0 12px 30px rgba(64,111,230,.30),inset 0 1px 0 rgba(255,255,255,.2);
       transition:transform .2s ease,filter .2s ease;
     }
     .join-btn:hover { transform:translateY(-2px);filter:brightness(1.06); }
     .join-btn:active { transform:translateY(1px); }
-    .telegram-icon { width:30px;height:30px;display:grid;place-items:center;background:#fff;border-radius:50%;color:#0aa77e; }
+    .telegram-icon { width:30px;height:30px;display:grid;place-items:center;background:#fff;border-radius:50%;color:#416de0; }
     .telegram-icon svg { width:17px;height:17px;fill:currentColor; }
-    .secure { margin:24px 0 0;display:flex;justify-content:center;align-items:center;gap:7px;color:#788c85;font-size:10px;font-weight:800;letter-spacing:.18em; }
+    .secure { margin:24px 0 0;display:flex;justify-content:center;align-items:center;gap:7px;color:#8998bd;font-size:10px;font-weight:800;letter-spacing:.18em; }
     .secure svg { width:13px;height:13px;fill:currentColor; }
-    .managed { margin:14px 0 0;color:#73877f;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase; }
+    .managed { margin:14px 0 0;color:#8998bd;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase; }
     @media(max-width:420px) { .card{padding:36px 22px 32px;border-radius:25px}.avatar-wrap{width:105px;height:105px}.intro{font-size:13px}.feature{font-size:12px} }
     @media(prefers-reduced-motion:reduce) { *,*::before,*::after{animation:none!important;transition:none!important} }
   </style>
